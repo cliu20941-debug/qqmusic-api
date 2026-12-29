@@ -1,0 +1,12 @@
+{
+  "name": "qqmusic-api-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "自建 QQ 音乐接口服务：搜索 / 直链 / 歌词 / 榜单 / 音频代理",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs"
+  }
+}
